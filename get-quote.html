@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Get Your Quote - VP Mobile Mechanic" />
+    <meta name="robots" content="index, follow">
+    <title>Get Your Quote - VP Mobile Mechanic</title>
+    <link rel="stylesheet" href="handyman_2.css" />
+</head>
+
+<body>
+    <header>
+        <!-- Logo and Navigation Bar -->
+        <div class="header-main">
+            <div class="logo-section">
+                <h1 class="logo">VP <span>Mobile Mechanic</span></h1>
+                <p class="tagline-sub">Vehicle Servicing Based In Bedford</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="handyman_2.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li class="dropdown-container">
+                        <a href="#">SERVICES</a><span class="dropdown">▼</span>
+                        <ul class="dropdown-menu">
+                            <li><a href="service-major.html">Major Service</a></li>
+                            <li><a href="service-full.html">Full Service</a></li>
+                            <li><a href="service-interim.html">Interim Service</a></li>
+                            <li><a href="service-batteries.html">Batteries</a></li>
+                            <li><a href="service-timing-chain-belt.html">Timing Belt/Chain</a></li>
+                            <li><a href="service-clutch-replacement.html">Clutch Replacement</a></li>
+                            <li><a href="service-gearbox-replacement.html">Gearbox Replacement</a></li>
+                            <li><a href="service-engine-replacement.html">Engine Replacement</a></li>
+                            <li><a href="service-summer-check.html">Summer Check</a></li>
+                            <li><a href="service-tyre-pressure.html">Tyre Pressure Check</a></li>
+                            <li><a href="service-winter-check.html">Winter Check</a></li>
+                            <li><a href="service-suspension.html">Suspension</a></li>
+                            <li><a href="service-brakes.html">Brakes</a></li>
+                            <li><a href="service-exhaust.html">Exhaust</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="call-now.html">CONTACT US</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <!-- Top Contact Bar -->
+        <div class="top-bar">
+            <div class="top-bar-content">
+                <span>📞 +44 7776 700977</span>
+                <span>✉️ 'email'</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Quote Section -->
+    <main>
+        <section class="quote-section">
+            <div class="quote-container">
+                <h1 class="quote-title">Get Your Free Quote</h1>
+                <div class="quote-divider-row">
+                    <span class="divider-circle"></span>
+                    <span class="divider-line"></span>
+                    <span class="divider-circle"></span>
+                </div>
+
+                <p class="quote-subtitle">Fill out the form below and we'll provide you with a competitive quote for your vehicle service or repair.</p>
+
+                <div class="quote-form-section">
+                    <form class="quote-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Full Name *</label>
+                                <input type="text" id="name" name="name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="vehicle">Vehicle Type *</label>
+                                <select id="vehicle" name="vehicle" required>
+                                    <option value="">Select your vehicle type</option>
+                                    <option value="car">Car</option>
+                                    <option value="van">Van</option>
+                                    <option value="suv">SUV</option>
+                                    <option value="truck">Truck</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="registration">Vehicle Registration *</label>
+                                <input type="text" id="registration" name="registration" placeholder="e.g., AB21 XYZ" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="mileage">Mileage (optional)</label>
+                                <input type="text" id="mileage" name="mileage" placeholder="e.g., 45,000 miles">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="service">Service Required *</label>
+                            <select id="service" name="service" required>
+                                <option value="">Select a service</option>
+                                <option value="major-service">Major Service</option>
+                                <option value="full-service">Full Service</option>
+                                <option value="interim-service">Interim Service</option>
+                                <option value="batteries">Batteries</option>
+                                <option value="timing-belt-chain">Timing Belt/Chain</option>
+                                <option value="clutch-replacement">Clutch Replacement</option>
+                                <option value="gearbox-replacement">Gearbox Replacement</option>
+                                <option value="engine-replacement">Engine Replacement</option>
+                                <option value="wheel-balancing">Wheel Balancing</option>
+                                <option value="tyre-pressure">Tyre Pressure Check</option>
+                                <option value="summer-check">Summer Check</option>
+                                <option value="winter-check">Winter Check</option>
+                                <option value="suspension">Suspension</option>
+                                <option value="brakes">Brakes</option>
+                                <option value="exhaust">Exhaust</option>
+                                <option value="brakes">Brakes</option>
+                                <option value="exhaust">Exhaust</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Additional Details (optional)</label>
+                            <textarea id="description" name="description" rows="5" placeholder="Tell us more about your vehicle or any specific issues you're experiencing..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="terms" name="terms" required>
+                            <label for="terms">I agree to be contacted regarding my quote</label>
+                        </div>
+
+                        <button type="submit" class="submit-button">Get My Free Quote</button>
+                    </form>
+                </div>
+
+                <div class="quote-info">
+                    <h3>Why Choose Us?</h3>
+                    <ul>
+                        <li>✓ Free, no-obligation quotes</li>
+                        <li>✓ Fast response times</li>
+                        <li>✓ Competitive pricing</li>
+                        <li>✓ Professional service</li>
+                        <li>✓ 12+ years of experience</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 VP Mobile Mechanic. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="handyman_2.js"></script>
+</body>
+
+</html>
